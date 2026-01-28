@@ -1,0 +1,27 @@
+# Tokens e senhas - NUNCA fazer upload!
+token*.txt
+*.token
+ghp_*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Outputs
+output/*.pdf
+
+# Node
+questionarios-site/node_modules/
+questionarios-site/.next/
+questionarios-site/out/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
