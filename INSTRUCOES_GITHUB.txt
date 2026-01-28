@@ -1,0 +1,56 @@
+═══════════════════════════════════════════════════════════════
+  COMO FAZER UPLOAD PARA O GITHUB
+═══════════════════════════════════════════════════════════════
+
+OPÇÃO 1 - MAIS FÁCIL (GitHub Desktop):
+---------------------------------------
+1. Baixe e instale GitHub Desktop: https://desktop.github.com/
+2. Faça login com sua conta (drsetty)
+3. Clique em "File" → "Add Local Repository"
+4. Selecione a pasta: c:\Users\leona\OneDrive\Área de Trabalho\questionarioi
+5. Clique em "Publish repository"
+6. Pronto! ✓
+
+
+OPÇÃO 2 - Linha de comando (Terminal):
+---------------------------------------
+1. Abra o Terminal (PowerShell ou CMD) COMO ADMINISTRADOR
+2. Digite os comandos:
+
+   cd "c:\Users\leona\OneDrive\Área de Trabalho\questionarioi"
+   git push -u origin main
+
+3. Vai pedir seu usuário e senha do GitHub
+   - Usuário: drsetty
+   - Senha: USE UM TOKEN (não a senha normal)
+     → Crie o token em: https://github.com/settings/tokens
+     → Clique em "Generate new token (classic)"
+     → Marque "repo" e copie o token gerado
+     → Use o TOKEN como senha
+
+4. Pronto! ✓
+
+
+OPÇÃO 3 - Script automático:
+-----------------------------
+1. Clique duas vezes em: UPLOAD_GITHUB.bat
+2. Digite suas credenciais quando pedir
+3. Pronto! ✓
+
+
+═══════════════════════════════════════════════════════════════
+  DEPOIS DO UPLOAD
+═══════════════════════════════════════════════════════════════
+
+Seu repositório estará em:
+→ https://github.com/drsetty/questionarios_mastocitos
+
+Para fazer deploy no Vercel:
+1. Acesse: https://vercel.com/new
+2. Conecte sua conta do GitHub
+3. Selecione: questionarios_mastocitos
+4. Clique em "Deploy"
+5. Aguarde 2-3 minutos
+6. ✓ Site no ar!
+
+═══════════════════════════════════════════════════════════════

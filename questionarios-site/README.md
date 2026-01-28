@@ -1,22 +1,48 @@
-# Questionários de Ativação de Mastócitos
+# 🏥 Questionários de Mastócitos
 
-Site interativo para responder questionários de avaliação clínica de síndromes relacionadas a mastócitos.
+Site interativo para responder questionários médicos de avaliação de síndromes relacionadas a mastócitos.
 
-## 🚀 Funcionalidades
+## 🌐 Demo Online
 
-- **Questionário 1**: Ativação de Mastócitos (com escala de intensidade 1-10)
-- **Questionário 2**: Síndrome de Liberação de Mediadores (com sistema de pontuação diagnóstica)
-- Cálculo automático de resultados
-- Interface responsiva e moderna
-- Impressão de resultados
-- Deploy fácil no Vercel
+🔗 **[Ver Site ao Vivo](https://questionarios-mastocitos.vercel.app)** _(após deploy)_
 
-## 📋 Pré-requisitos
+## 📋 Funcionalidades
 
-- Node.js 18+ instalado
-- npm ou yarn
+### Questionário 1: Ativação de Mastócitos
+- ✅ 38 sintomas distribuídos em 9 categorias
+- ✅ Escala de intensidade de 1 a 10
+- ✅ Cálculo automático de estatísticas:
+  - Total de sintomas marcados
+  - Percentual do total
+  - Intensidade total somada
+  - Intensidade média
 
-## 🛠️ Instalação Local
+### Questionário 2: Síndrome de Liberação de Mediadores
+- ✅ Sistema de pontuação diagnóstica
+- ✅ Interpretação automática dos resultados:
+  - **0-8 pontos**: Pontuação baixa
+  - **9-13 pontos**: Ativação patológica assumida
+  - **14+ pontos**: Diagnóstico clinicamente confirmado
+- ✅ Múltiplas categorias de sintomas
+- ✅ Perguntas gerais e histórico
+
+## 🚀 Tecnologias
+
+- **Next.js 14** - Framework React
+- **TypeScript** - Tipagem estática
+- **Tailwind CSS** - Estilização moderna
+- **Vercel** - Hospedagem e deploy
+
+## 📱 Características
+
+- 📱 **Responsivo** - Funciona em celular, tablet e desktop
+- 🎨 **Interface moderna** - Design limpo e intuitivo
+- 🖨️ **Impressão** - Resultados podem ser impressos
+- 🔒 **Privacidade** - Nenhum dado é armazenado (tudo no navegador)
+- ⚡ **Rápido** - Cálculos instantâneos em tempo real
+- ♿ **Acessível** - Seguindo boas práticas de acessibilidade
+
+## 💻 Instalação Local
 
 ```bash
 # Instalar dependências
@@ -26,107 +52,62 @@ npm install
 npm run dev
 
 # Abrir no navegador
-# http://localhost:3000
+http://localhost:3000
 ```
 
-## 🌐 Deploy no Vercel
+## 📦 Deploy
 
-### Opção 1: Via CLI (Recomendado)
+### Deploy no Vercel (Recomendado)
 
-```bash
-# Instalar Vercel CLI
-npm install -g vercel
+1. Fork ou clone este repositório
+2. Acesse [vercel.com](https://vercel.com)
+3. Clique em "New Project"
+4. Importe este repositório
+5. Clique em "Deploy"
+6. ✅ Pronto! Site no ar em 2-3 minutos
 
-# Login no Vercel
-vercel login
-
-# Deploy
-vercel
-
-# Deploy para produção
-vercel --prod
-```
-
-### Opção 2: Via GitHub + Vercel Dashboard
-
-1. **Criar repositório Git:**
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   ```
-
-2. **Enviar para GitHub:**
-   ```bash
-   # Criar repositório no GitHub primeiro
-   git remote add origin https://github.com/seu-usuario/questionarios-site.git
-   git branch -M main
-   git push -u origin main
-   ```
-
-3. **Deploy no Vercel:**
-   - Acesse [vercel.com](https://vercel.com)
-   - Clique em "New Project"
-   - Importe seu repositório do GitHub
-   - Vercel detectará automaticamente Next.js
-   - Clique em "Deploy"
-
-### Opção 3: Via Vercel Dashboard (Upload Direto)
-
-1. Acesse [vercel.com](https://vercel.com)
-2. Clique em "Add New..." → "Project"
-3. Clique em "Deploy from Git" ou arraste a pasta do projeto
-4. Vercel fará o deploy automaticamente
-
-## 📱 Estrutura do Projeto
+## 📄 Estrutura do Projeto
 
 ```
 questionarios-site/
 ├── app/
-│   ├── page.tsx              # Página inicial
-│   ├── questionario1/        # Questionário 1
-│   │   └── page.tsx
-│   ├── questionario2/        # Questionário 2
-│   │   └── page.tsx
-│   ├── layout.tsx            # Layout principal
-│   └── globals.css           # Estilos globais
-├── public/                   # Arquivos públicos
-├── package.json             # Dependências
-└── next.config.js           # Configuração Next.js
+│   ├── page.tsx                    # Página inicial
+│   ├── questionario1/page.tsx      # Questionário 1
+│   ├── questionario2/page.tsx      # Questionário 2
+│   ├── layout.tsx                  # Layout principal
+│   └── globals.css                 # Estilos globais
+├── public/                         # Arquivos públicos
+├── package.json                    # Dependências
+└── README.md                       # Este arquivo
 ```
 
-## 🎨 Tecnologias Utilizadas
+## ⚠️ Aviso Médico
 
-- **Next.js 14** - Framework React
-- **TypeScript** - Tipagem estática
-- **Tailwind CSS** - Estilização
-- **React** - Biblioteca UI
+Este site é uma **ferramenta de triagem clínica** e:
 
-## 📊 Sistemas de Pontuação
+- ❌ **NÃO substitui** consulta médica profissional
+- ❌ **NÃO fornece** diagnósticos definitivos
+- ✅ **DEVE** ser interpretado por médico especialista
+- ✅ **É** apenas para uso médico profissional
 
-### Questionário 1
-- Avalia 38 sintomas em 9 categorias
-- Escala de intensidade: 1 (muito leve) a 10 (insuportável)
-- Calcula: total de sintomas, percentual, intensidade média
+## 🤝 Contribuindo
 
-### Questionário 2
-- Sistema de pontuação diagnóstica
-- Cada sintoma vale 0, 1 ou 2 pontos
-- Interpretação:
-  - **0-8 pontos**: Pontuação baixa
-  - **9-13 pontos**: Ativação patológica assumida
-  - **14+ pontos**: Diagnóstico clinicamente confirmado
+Contribuições são bem-vindas! Para mudanças importantes:
 
-## ⚠️ Aviso Importante
+1. Faça um Fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/NovaFuncionalidade`)
+3. Commit suas mudanças (`git commit -m 'Adiciona nova funcionalidade'`)
+4. Push para a branch (`git push origin feature/NovaFuncionalidade`)
+5. Abra um Pull Request
 
-Este site é uma ferramenta de triagem clínica e **NÃO SUBSTITUI** consulta médica profissional. Os resultados devem ser interpretados por um médico especialista.
+## 📝 Licença
 
-## 📄 Licença
+Este projeto é para uso médico profissional. Todos os direitos reservados.
 
-Para uso médico profissional apenas.
+## 📧 Contato
 
-## 🤝 Suporte
+Para dúvidas ou sugestões, abra uma [issue](https://github.com/drsetty/questionarios_mastocitos/issues) no GitHub.
 
-Em caso de dúvidas sobre o deploy:
-- [Documentação Vercel](https://vercel.com/docs)
-- [Documentação Next.js](https://nextjs.org/docs)
+---
+
+**Desenvolvido com ❤️ para profissionais de saúde**
