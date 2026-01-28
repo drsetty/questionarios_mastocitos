@@ -1,0 +1,27 @@
+═══════════════════════════════════════════════════════════════
+  GITHUB DESKTOP - MÉTODO MAIS FÁCIL!
+═══════════════════════════════════════════════════════════════
+
+1. BAIXAR E INSTALAR:
+   → https://desktop.github.com/
+   → Clique em "Download for Windows"
+   → Execute o instalador
+
+2. FAZER LOGIN:
+   → Abra o GitHub Desktop
+   → Clique em "Sign in to GitHub.com"
+   → Faça login com: drsetty
+
+3. ADICIONAR REPOSITÓRIO:
+   → File → Add Local Repository
+   → Selecione: c:\Users\leona\OneDrive\Área de Trabalho\questionarioi
+   → Clique "Add Repository"
+
+4. FAZER UPLOAD:
+   → Clique em "Publish repository"
+   → Nome: questionarios_mastocitos
+   → Clique "Publish Repository"
+   
+✅ PRONTO! Sem precisar digitar token!
+
+═══════════════════════════════════════════════════════════════

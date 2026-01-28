@@ -1,0 +1,31 @@
+═══════════════════════════════════════════════════════════════
+  GITHUB DESKTOP - PASSO A PASSO
+═══════════════════════════════════════════════════════════════
+
+📍 PASSO 1: ABRIR GITHUB DESKTOP
+   → Abra o aplicativo "GitHub Desktop" no seu computador
+
+📍 PASSO 2: ADICIONAR O REPOSITÓRIO LOCAL
+   → Clique em "File" (no topo)
+   → Clique em "Add Local Repository..."
+   → Clique em "Choose..."
+   → Navegue até: c:\Users\leona\OneDrive\Área de Trabalho\questionarioi
+   → Clique "Select Folder"
+   → Clique "Add Repository"
+
+📍 PASSO 3: PUBLICAR NO GITHUB
+   → Vai aparecer um botão "Publish repository" no topo
+   → Clique nele
+   → Nome: questionarios_mastocitos
+   → Descrição (opcional): Questionários de Mastócitos traduzidos + site
+   → ⚠️ DESMARQUE "Keep this code private" se quiser público
+   → Clique "Publish Repository"
+
+✅ PRONTO! Seus arquivos estarão no GitHub!
+
+═══════════════════════════════════════════════════════════════
+
+🌐 Para ver online, acesse:
+   https://github.com/drsetty/questionarios_mastocitos
+
+═══════════════════════════════════════════════════════════════
