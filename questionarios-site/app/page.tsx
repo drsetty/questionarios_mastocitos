@@ -74,8 +74,9 @@ export default function Home() {
           </div>
         </div>
 
-        <footer className="mt-12 text-center text-gray-600 text-sm">
+        <footer className="mt-12 text-center text-gray-600 text-sm space-y-2">
           <p>© 2026 - Questionários de Avaliação Clínica | Apenas para uso médico profissional</p>
+          <p className="text-gray-500">Desenvolvido por Leonardo Aziz</p>
         </footer>
       </div>
     </div>

@@ -1,0 +1,48 @@
+═══════════════════════════════════════════════════════════════
+  DEPLOY NO VERCEL - PASSO A PASSO
+═══════════════════════════════════════════════════════════════
+
+🌐 SITE: https://vercel.com/new
+
+📋 PASSOS:
+
+1️⃣ FAZER LOGIN:
+   → Clique em "Continue with GitHub"
+   → Faça login com sua conta GitHub (drsetty)
+   → Autorize o Vercel (se pedir)
+
+2️⃣ IMPORTAR REPOSITÓRIO:
+   → Na página "Import Git Repository"
+   → Procure por: questionarios_mastocitos
+   → Clique em "Import" ao lado dele
+
+3️⃣ CONFIGURAR PROJETO:
+   → Project Name: questionarios-mastocitos (ou o que quiser)
+   → Framework Preset: Next.js (já detectado automaticamente)
+   → Root Directory: questionarios-site
+      ⚠️ IMPORTANTE: Clique em "Edit" e selecione "questionarios-site"
+   → Build Command: npm run build (já preenchido)
+   → Output Directory: .next (já preenchido)
+
+4️⃣ FAZER DEPLOY:
+   → Clique no botão azul "Deploy"
+   → Aguarde 2-3 minutos (vai mostrar progresso)
+   → ✅ Quando terminar, vai mostrar "Congratulations!"
+
+5️⃣ ACESSAR SEU SITE:
+   → Vai aparecer um link tipo: questionarios-mastocitos.vercel.app
+   → Clique nele para ver seu site no ar!
+
+═══════════════════════════════════════════════════════════════
+
+⚠️ ATENÇÃO NO PASSO 3:
+   Você DEVE configurar "Root Directory" para "questionarios-site"
+   porque o site Next.js está nessa pasta!
+
+═══════════════════════════════════════════════════════════════
+
+🎉 PRONTO! Seu site estará no ar em poucos minutos!
+
+URL será tipo: https://questionarios-mastocitos.vercel.app
+
+═══════════════════════════════════════════════════════════════
